@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest identifier="MECH305-CH1-V1" version="1.0" xmlns="http://www.imsproject.org/xsd/imscp_rootv1p1p2" xmlns:adlcp="http://www.adlnet.org/xsd/adlcp_rootv1p2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <metadata><schema>ADL SCORM</schema><schemaversion>1.2</schemaversion></metadata>
+  <organizations default="ORG"><organization identifier="ORG"><title>MECH 305 — Chapter 1: Tension, Compression, and Shear</title><item identifier="CH1" identifierref="SCO1"><title>Chapter 1 Interactive Module</title><adlcp:masteryscore>80</adlcp:masteryscore></item></organization></organizations>
+  <resources><resource identifier="SCO1" type="webcontent" adlcp:scormtype="sco" href="index.html"><file href="index.html"/><file href="style.css"/><file href="physics.js"/><file href="scorm.js"/><file href="app.js"/></resource></resources>
+</manifest>
