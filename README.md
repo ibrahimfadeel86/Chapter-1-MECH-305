@@ -33,3 +33,14 @@ Open [Settings → Pages](https://github.com/ibrahimfadeel86/Chapter-1-MECH-305/
 After successful publication, the expected address is https://ibrahimfadeel86.github.io/Chapter-1-MECH-305/ . This is not a claim that the site is already live.
 
 [Download the SCORM 1.2 package](chapter-1-scorm12.zip). Import this ZIP into an LMS for grade reporting.
+
+
+## 3D application studio — revision 2
+
+Lessons and labs now include offline, rotatable shaded 3D models of an industrial tie-rod test bench, a bridge girder on an elastomeric bearing, and a lifting-linkage pin connection. Use the three application buttons at the top of the module. Drag to orbit or use the keyboard/view buttons; zoom, hide labels, inspect load arrows, and explode the bridge/pin assemblies. The axial and shear labs have optional exaggerated elastic deformation; invalid elastic-model conditions suppress it.
+
+Each scenario includes a practical design challenge and an explanation of the load path and modeling assumptions. These are idealized teaching models, not photorealistic scans or finite-element analyses. The tie-rod model normalizes length and enlarges diameter for visibility. The pad and connection geometry responds to dimensions; context structures are schematic. Captions identify deformation magnification. All models work offline inside the SCORM package without CDN dependencies.
+
+`scenes.js` implements mesh projection, shading and interaction; `applications.js` contains scenario briefs. The SCORM ZIP and manifest include both. Existing learning progress and quiz scoring remain compatible.
+
+Validation: numerical engineering and simulated SCORM checks passed; native-canvas rendering and controller tests covered rotation, keyboard/pointer input, zoom, exploded views, numeric updates, invalid-input guards, lesson/lab navigation and the quiz route. Rendered model images were visually inspected. Full browser layout and actual LMS testing remain outstanding.
