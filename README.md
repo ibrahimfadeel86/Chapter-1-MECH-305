@@ -44,3 +44,12 @@ Each scenario includes a practical design challenge and an explanation of the lo
 `scenes.js` implements mesh projection, shading and interaction; `applications.js` contains scenario briefs. The SCORM ZIP and manifest include both. Existing learning progress and quiz scoring remain compatible.
 
 Validation: numerical engineering and simulated SCORM checks passed; native-canvas rendering and controller tests covered rotation, keyboard/pointer input, zoom, exploded views, numeric updates, invalid-input guards, lesson/lab navigation and the quiz route. Rendered model images were visually inspected. Full browser layout and actual LMS testing remain outstanding.
+
+
+## Figure controls — revision 3
+
+Above every 3D figure, select Dark studio, Light studio, Plain white, Blueprint, or Custom colour. The colour picker selects a solid custom background; Show ground grid can be switched off independently. Reset background restores Dark studio with its grid. These appearance choices apply across lessons and labs and are remembered in this browser when local storage is available. They do not change engineering calculations, quiz scores or SCORM completion.
+
+Below each figure, radio buttons select horizontal rotation angles of 0°, 30°, 45°, 60°, 90° or 180°. No numeric angle entry is required. Pointer and keyboard rotation remain available; Free rotation indicates a view that does not match one of the presets. Front selects 0° and resets elevation; Isometric restores the original perspective and zoom without changing background preferences.
+
+Rendering and controller checks cover all presets, custom colour, grid, browser persistence, blocked storage and all six rotation radios. Model snapshots were visually inspected; full browser layout and actual LMS validation remain outstanding.
